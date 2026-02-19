@@ -9,7 +9,7 @@ RUN corepack enable
 FROM base AS prepare
 # Set working directory
 WORKDIR /app
-RUN pnpm add -g turbo
+RUN pnpm add turbo --global
 COPY . .
 RUN turbo prune auth-service --docker
 
